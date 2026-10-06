@@ -7,6 +7,6 @@ public class Main {
         int age2 = 788889080;
         long phone = 3839900909098800L;
         float pie = 3.14F;
-    }
+    } hello;
 
 }
